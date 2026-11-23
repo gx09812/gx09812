@@ -153,16 +153,18 @@ A hands-on embedded systems project focused on building and controlling a small 
 
 <br/>
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=gx09812&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gx09812&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=gx09812&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" alt="GitHub Stats"/>
+
+<img src="https://streak-stats.demolab.com?user=gx09812&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gx09812&layout=compact&theme=tokyonight&hide_border=true" width="60%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gx09812&layout=compact&theme=tokyonight&hide_border=true" width="60%" alt="Top Languages"/>
 
 </div>
 
